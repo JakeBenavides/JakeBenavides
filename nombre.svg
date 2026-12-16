@@ -2,17 +2,18 @@
   <clipPath id="c">
     <rect x="42" y="0" height="60" width="0">
       <animate attributeName="width" dur="7s" repeatCount="indefinite" calcMode="discrete"
-        values="0;24;48;72;96;120;144;168;192;216;240;264;288;312;336"
+        values="0;24;48;72;96;120;144;168;192;216;240;264;288;312;345"
         keyTimes="0;0.021;0.043;0.064;0.086;0.107;0.129;0.15;0.171;0.193;0.214;0.236;0.257;0.279;0.3"/>
     </rect>
   </clipPath>
   <g>
     <animate attributeName="opacity" dur="7s" repeatCount="indefinite"
       values="1;1;0;0" keyTimes="0;0.7;0.9;1"/>
-font-family="Georgia, serif" font-size="38" font-style="italic" fill="#58a6ff">Jake Benavides</text>
+    <text x="42" y="42" textLength="336" lengthAdjust="spacingAndGlyphs" clip-path="url(#c)"
+      font-family="Georgia, serif" font-size="38" font-style="italic" fill="#58a6ff">Jake Benavides</text>
     <rect x="42" y="12" width="3" height="38" fill="#58a6ff">
       <animate attributeName="x" dur="7s" repeatCount="indefinite" calcMode="discrete"
-        values="42;66;90;114;138;162;186;210;234;258;282;306;330;354;378"
+        values="42;66;90;114;138;162;186;210;234;258;282;306;330;354;384"
         keyTimes="0;0.021;0.043;0.064;0.086;0.107;0.129;0.15;0.171;0.193;0.214;0.236;0.257;0.279;0.3"/>
     </rect>
   </g>
