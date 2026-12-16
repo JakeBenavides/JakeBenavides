@@ -2,7 +2,7 @@
   <img src="./nombre.svg" alt="Jake Benavides" />
 </p>
 
-<div align="left">
+<div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=JakeBenavides&show_icons=true&theme=dark" height="150" alt="stats graph" />
   <br>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JakeBenavides&layout=compact&theme=merko" height="150" alt="languages graph" />
