@@ -43,4 +43,4 @@
   <a href="mailto:mplox59@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Gmail" /></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/JakeBenavides/JakeBenavides/snake-output/snake.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/JakeBenavides/JakeBenavides/snake-output/snake.svg?v=2" alt="Snake animation" />
