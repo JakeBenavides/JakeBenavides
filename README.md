@@ -2,8 +2,6 @@
   <img src="./nombre.svg" alt="Jake Benavides" />
 </p>
 
-<img align="right" height="300" src="https://i.redd.it/2ku7dml6d2891.jpg" alt="avatar" />
-
 <div align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=JakeBenavides&show_icons=true&theme=dark" height="150" alt="stats graph" />
   <br>
