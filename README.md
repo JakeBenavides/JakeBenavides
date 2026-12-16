@@ -37,7 +37,7 @@
 <h3>📫 Contacto</h3>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/Jake Benavides"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" height="35" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/jakebenavides/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" height="35" alt="LinkedIn" /></a>
   <a href="mailto:mplox59@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35" alt="Gmail" /></a>
 </p>
 
